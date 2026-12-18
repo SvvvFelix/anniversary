@@ -1,0 +1,9 @@
+/* counter */
+.counter{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:26px}
+.unit{background:var(--surface);border:1px solid #3a1630;border-radius:20px;padding:26px 8px;text-align:center}
+.unit b{display:block;font-family:var(--serif);font-size:clamp(2.2rem,8vw,4rem);color:var(--pink);line-height:1;font-variant-numeric:tabular-nums}
+.unit span{color:var(--muted);font-size:.9rem}
+.total{font-family:var(--serif);font-size:clamp(1.3rem,3.4vw,1.9rem);font-style:italic;color:var(--pink-soft)}
+.countdown{margin-top:34px;padding:26px;border-radius:24px;background:linear-gradient(135deg,var(--pink-deep),#3a0b24);text-align:center}
+.countdown p{margin:0;font-size:1.05rem}
+.countdown strong{font-family:var(--serif);font-size:2.4rem;display:block}

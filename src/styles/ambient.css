@@ -1,0 +1,10 @@
+/* latar hidup */
+.amb{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+.orb{position:absolute;border-radius:50%;filter:blur(80px);opacity:.32;animation:drift 16s ease-in-out infinite alternate}
+.o1{width:55vmax;height:55vmax;left:-18vmax;top:-12vmax;background:radial-gradient(circle,#ff4d94,transparent 65%)}
+.o2{width:60vmax;height:60vmax;right:-22vmax;bottom:-20vmax;background:radial-gradient(circle,#b3125a,transparent 65%);animation-duration:21s}
+@keyframes drift{to{transform:translate(9vmax,7vmax) scale(1.15)}}
+.sp{position:absolute;border-radius:50%;background:var(--pink-soft);box-shadow:0 0 8px var(--pink);animation:twinkle 3.5s ease-in-out infinite}
+@keyframes twinkle{0%,100%{opacity:.08;transform:scale(.6)}50%{opacity:.9;transform:scale(1.3)}}
+.rh{position:absolute;bottom:-40px;color:var(--pink);opacity:0;animation:rise 13s linear infinite}
+.page,.next{position:relative;z-index:1}

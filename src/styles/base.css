@@ -1,0 +1,16 @@
+:root{
+  --bg:#070509; --surface:#140d14; --surface-2:#1d121c;
+  --pink:#ff4d94; --pink-soft:#ffb3d1; --pink-deep:#b3125a;
+  --text:#f6e9ef; --muted:#b79aa8;
+  --name:"Cormorant Garamond",Georgia,serif; --serif:"Fraunces",Georgia,serif; --sans:"Quicksand",system-ui,sans-serif; --script:"Great Vibes",cursive;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.65;overflow-x:hidden}
+.wrap{max-width:980px;margin:0 auto;padding:0 22px}
+section{padding:84px 0}
+h1,h2,h3{font-family:var(--serif);margin:0;font-weight:700;line-height:1.05}
+h2{font-family:var(--script);font-weight:400;font-size:clamp(2.6rem,8vw,4.2rem);line-height:1.1;color:var(--pink-soft);margin-bottom:14px;text-align:center;text-shadow:0 0 22px rgba(255,77,148,.45)}
+.lead{color:var(--muted);max-width:56ch;margin:0 auto 42px;text-align:center}
+:focus-visible{outline:2px solid var(--pink);outline-offset:3px}
